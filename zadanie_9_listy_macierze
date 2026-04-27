@@ -1,0 +1,19 @@
+lista = [10, "Python", 3.14, True, "Kod", 7, 99, "AI", 0, "C++"]
+
+print(f"Cała lista: {lista}")
+print(f"Elementy od 2 do 6: {lista[1:6]}")
+print(f"Co drugi element: {lista[::2]}")
+print(f"Ostatni element: {lista[-1]}")
+print(f"Przedostatni element: {lista[-2]}")
+
+napis_lista = list("Python")
+print(f"Lista z napisu: {napis_lista}")
+
+macierz = [["X" for _ in range(10)] for _ in range(4)]
+
+print("Macierz 2D:")
+for wiersz in macierz:
+    print(wiersz)
+
+print(f"Co druga podlista: {macierz[::2]}")
+print(f"Trzeci element czwartej podlisty: {macierz[3][2]}")
